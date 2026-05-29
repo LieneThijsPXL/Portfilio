@@ -1131,3 +1131,82 @@ footer {
     right: 20px;
     bottom: 10px;
 }
+
+/* WPL2 CASE + WPL PAGINA */
+.wpl-card {
+    background: var(--bg-light);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    margin-bottom: 2rem;
+    border-left: 5px solid var(--primary-color);
+}
+
+.wpl-card h2 {
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
+
+.wpl-card p {
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
+
+.deliverables {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.deliverables a,
+.wpl-link-card {
+    background: var(--primary-color);
+    color: white;
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.deliverables a:hover,
+.wpl-link-card:hover {
+    background: var(--accent-color);
+    transform: translateY(-4px);
+}
+
+.wpl-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+}
+
+.wpl-link-card {
+    display: block;
+    min-height: 180px;
+}
+
+.wpl-link-card h2 {
+    margin-bottom: 1rem;
+}
+
+.wpl-link-card p {
+    font-weight: normal;
+}
+
+.museum-assets{
+    display:flex;
+    justify-content:center;
+    align-items:flex-end;
+    gap:80px;
+    margin-top:60px;
+}
+
+.museum-assets img:first-child{
+    max-height:90px;
+}
+
+.museum-assets img:last-child{
+    max-height:140px;
+}
